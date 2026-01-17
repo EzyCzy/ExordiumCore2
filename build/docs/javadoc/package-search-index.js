@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.ezyczy.exordiumCore2"},{"l":"com.ezyczy.exordiumCore2.api"},{"l":"com.ezyczy.exordiumCore2.exceptions"},{"l":"com.ezyczy.exordiumCore2.inventories"},{"l":"com.ezyczy.exordiumCore2.player"}];updateSearchResults();

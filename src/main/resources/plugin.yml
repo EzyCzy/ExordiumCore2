@@ -1,0 +1,4 @@
+name: ExordiumCore2
+version: '0.1'
+main: com.ezyczy.exordiumCore2.ExordiumCore2
+api-version: '1.21'
